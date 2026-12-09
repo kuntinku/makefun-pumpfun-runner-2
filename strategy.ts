@@ -24,7 +24,11 @@
 //
 // Local sim on this kit's dev window (kit's own sim port): net PnL +2.390 SOL
 // over 259 coins / 259 round trips, win rate 14.7%, max drawdown 0.135,
-// guardrails met. Re-tuned on this kit in this session: trailing stop 60% ->
+// guardrails met. Kit grade-local (process driver) on the same code: +2.496
+// SOL, result_sha256 c8a94aa18b985f263c69d1a5f99479673921d00a13ccb692ae7f19c4fcc69e4e,
+// action_log_sha256 43d0b1862df90f6517a187bec2f8e615a1db7aa99824b320674351ce84bd530c,
+// L1 regrade reproduced byte for byte.
+// Re-tuned on this kit in this session: trailing stop 60% ->
 // 50% and real-SOL trailing stop 50% -> 30% (each step raised full-window net
 // and the 6h-slice mean). Honest caveat: the top 3 coins still made most of
 // the gains, and 6h slices of the dev window score +0.11 / -0.35 / -0.19 /
